@@ -1,5 +1,5 @@
 # Translations for the Avogadro molecular builder.
-# Copyright (C) 2006-2024 The Avogadro Project
+# Copyright (C) 2006-2026 The Avogadro Project
 # This file is distributed under the same license as the Avogadro package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Avogadro 1.99.0\n"
 "Report-Msgid-Bugs-To: avogadro-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-11-17 02:40+0000\n"
+"POT-Creation-Date: 2026-11-29 08:55+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1165,7 +1165,7 @@ msgstr ""
 msgid "Labels"
 msgstr ""
 
-#: qtgui/layermodel.cpp:147 qtplugins/licorice/licorice.h:29
+#: qtgui/layermodel.cpp:147 qtplugins/licorice/licorice.h:31
 msgctxt "stick / licorice rendering"
 msgid "Licorice"
 msgstr ""
@@ -3247,7 +3247,14 @@ msgid ""
 "Lammps input deck preview pane?"
 msgstr ""
 
-#: qtplugins/licorice/licorice.h:33
+#. i18n: file: qtplugins/qtaim/qtaimsettingswidget.ui:157
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel)
+#: qtplugins/licorice/licorice.cpp:78 qtplugins/meshes/meshes.cpp:163
+#: qtplugins/vanderwaals/vanderwaals.cpp:75 :1631
+msgid "Opacity:"
+msgstr ""
+
+#: qtplugins/licorice/licorice.h:36
 msgid "Render atoms as licorice / sticks."
 msgstr ""
 
@@ -3328,12 +3335,6 @@ msgstr ""
 #: qtplugins/measuretool/measuretool.h:33
 #: qtplugins/measuretool/measuretool.h:34
 msgid "Measure tool"
-msgstr ""
-
-#. i18n: file: qtplugins/qtaim/qtaimsettingswidget.ui:157
-#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel)
-#: qtplugins/meshes/meshes.cpp:163 qtplugins/vanderwaals/vanderwaals.cpp:75
-msgid "Opacity:"
 msgstr ""
 
 #: qtplugins/meshes/meshes.h:31
@@ -5464,10 +5465,10 @@ msgid ""
 "><span style=\" font-weight:600;\">a</span> - 'a' lattice coordinate "
 "(crystals only)<br/><span style=\" font-weight:600;\">b</span> - 'b' lattice "
 "coordinate (crystals only)<br/><span style=\" font-weight:600;\">c</span> - "
-"'c' lattice coordinate (crystals only)<br/><span style=\" font-weight:600;"
-"\">_</span> - A literal space (\" \"), useful for alignment<br/><span "
-"style=\" font-weight:600;\">0</span> - A literal 0 (\"0\"), useful for "
-"optimization flags<br/><span style=\" font-weight:600;\">1</span> - A "
+"'c' lattice coordinate (crystals only)<br/><span style=\" font-"
+"weight:600;\">_</span> - A literal space (\" \"), useful for alignment<br/"
+"><span style=\" font-weight:600;\">0</span> - A literal 0 (\"0\"), useful "
+"for optimization flags<br/><span style=\" font-weight:600;\">1</span> - A "
 "literal 1 (\"1\"), useful for optimization flags<br/></p></body></html>"
 msgstr ""
 
@@ -6114,10 +6115,10 @@ msgid ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"http://lammps."
-"sandia.gov/doc/units.html\"><span style=\" text-decoration: underline; color:"
-"#0057ae;\">http://lammps.sandia.gov/doc/units.html</span></a></p></body></"
-"html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"http://"
+"lammps.sandia.gov/doc/units.html\"><span style=\" text-decoration: "
+"underline; color:#0057ae;\">http://lammps.sandia.gov/doc/units.html</span></"
+"a></p></body></html>"
 msgstr ""
 
 #. i18n: file: qtplugins/lammpsinput/lammpsinputdialog.ui:87
@@ -6194,10 +6195,10 @@ msgid ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"http://lammps."
-"sandia.gov/doc/atom_style.html\"><span style=\" text-decoration: underline; "
-"color:#0057ae;\">http://lammps.sandia.gov/doc/atom_style.html</span></a></"
-"p></body></html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"http://"
+"lammps.sandia.gov/doc/atom_style.html\"><span style=\" text-decoration: "
+"underline; color:#0057ae;\">http://lammps.sandia.gov/doc/atom_style.html</"
+"span></a></p></body></html>"
 msgstr ""
 
 #. i18n: file: qtplugins/lammpsinput/lammpsinputdialog.ui:187
@@ -7996,16 +7997,16 @@ msgstr ""
 #. i18n: ectx: property (toolTip), widget (QTextEdit, edit_specialKPoints)
 msgid ""
 "<html><head/><body><p>Enter special k-points as such:</p><p>L 0.5 0.5 0.5</"
-"p><p>G 0.0 0.0 0.0</p><p>X 0.5 0.0 0.5</p><p>That is, &lt;symbol&gt; &lt;"
-"x&gt; &lt;y&gt; &lt;z&gt; where x, y, and z are fractional reciprocal space "
-"coordinates. Lines will be drawn connecting these k-points on the graph in "
-"the order you put them in. Please note that the orientation of your cell may "
-"have an effect on the locations of these reciprocal space points.</p><p>If "
-"the space group of the crystal has been perceived or set, the special k "
-"points will be automatically filled up with the primitive cell high symmetry "
-"points for that space group. There are a few space groups will different "
-"high symmetry points depending on the lattice (such as if a &gt; b or a &lt; "
-"b) - that is taken into account automatically.</p></body></html>"
+"p><p>G 0.0 0.0 0.0</p><p>X 0.5 0.0 0.5</p><p>That is, &lt;symbol&gt; "
+"&lt;x&gt; &lt;y&gt; &lt;z&gt; where x, y, and z are fractional reciprocal "
+"space coordinates. Lines will be drawn connecting these k-points on the "
+"graph in the order you put them in. Please note that the orientation of your "
+"cell may have an effect on the locations of these reciprocal space points.</"
+"p><p>If the space group of the crystal has been perceived or set, the "
+"special k points will be automatically filled up with the primitive cell "
+"high symmetry points for that space group. There are a few space groups will "
+"different high symmetry points depending on the lattice (such as if a &gt; b "
+"or a &lt; b) - that is taken into account automatically.</p></body></html>"
 msgstr ""
 
 #. i18n: file: qtplugins/yaehmop/banddialog.ui:149
